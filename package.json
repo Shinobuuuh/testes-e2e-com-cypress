@@ -1,0 +1,25 @@
+{
+  "name": "testes-e2e-com-cypress",
+  "version": "1.0.0",
+  "description": "TBD.",
+  "main": "cypress.config.js",
+  "scripts": {
+    "lint": "eslint cypress/**/*.js && eslint cypress.config.js",
+    "lint:fix": "eslint --fix cypress/**/*.js && eslint --fix cypress.config.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@faker-js/faker": "^8.0.2",
+    "cypress": "^15.6.0",
+    "cypress-iframe": "^1.0.1",
+    "cypress-mailosaur": "^2.13.0",
+    "eslint": "^8.43.0",
+    "eslint-plugin-cypress": "^2.13.3",
+    "globals": "^16.5.0"
+  }
+}
